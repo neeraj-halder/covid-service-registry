@@ -1,0 +1,5 @@
+steps:
+  build:
+    buildTool: "make"
+    # Use make command for building
+    command: "make build"
