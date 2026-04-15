@@ -1,5 +1,10 @@
+# .pipeline/config.yml
+general:
+  # The ID you created in Jenkins Credential Manager
+  gitCredentialsId: 'github-id'
+
 steps:
-  build:
-    buildTool: "make"
-    # Use make command for building
-    command: "make build"
+  checkout:
+    # Optional: If checking out a specific external repo
+    repository: 'https://github.com/neeraj-halder/covid-service-registry.git'
+    branch: 'main'
